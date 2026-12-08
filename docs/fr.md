@@ -113,3 +113,5 @@ tout de suite et liste ce qu'elle voit.
   les propose pas, et l'eau chaude est volontairement en lecture seule.
 - Ni la force du signal radio ni le numéro de nœud ne sont publiés.
 - Jamais testée sur une vraie passerelle, ni avec des identifiants réels.
+
+Intergas et son logo sont des marques de Intergas Verwarming B.V. Cette intégration est non officielle, sans lien avec Intergas Verwarming B.V. ni approuvée par Intergas Verwarming B.V.

@@ -82,3 +82,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+Intergas and its logo are trademarks of Intergas Verwarming B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Intergas Verwarming B.V.

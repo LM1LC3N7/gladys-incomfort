@@ -78,3 +78,5 @@ limitations under the License.
 The structure of the app, the handler wiring, the retry and pause policy and
 the command checks follow integrations of the same author, under the Apache
 License 2.0 of this repository.
+
+Intergas and its logo are trademarks of Intergas Verwarming B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Intergas Verwarming B.V.

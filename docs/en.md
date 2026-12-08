@@ -105,3 +105,5 @@ lists what it sees.
   water is read only on purpose.
 - Neither the radio signal strength nor the node number are published.
 - Never tested on a real gateway, nor with real credentials.
+
+Intergas and its logo are trademarks of Intergas Verwarming B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Intergas Verwarming B.V.

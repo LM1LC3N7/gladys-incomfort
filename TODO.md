@@ -61,6 +61,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header logo of https://www.intergas-verwarming.nl/ (https://www.intergas-verwarming.nl/app/themes/intergas-corporate/images/logo.da5a130b.svg, white, copied as is to assets/logo.svg and put on a dark card); the terms (/zakelijk/algemene-voorwaarden/, FME general sales terms) say nothing about logos, no brand or press page found; holder read in the terms: Intergas Verwarming B.V.
+
 - **Version**: 0.1.0 set by hand in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag; the first Release (patch) gives 0.1.1.
 - **License**: Apache-2.0, the standard text (no person named), shipped in the
